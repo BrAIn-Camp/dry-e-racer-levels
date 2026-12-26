@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<games>
+<games players="https://dry-e-racer.brain-camp.workers.dev/">
   <game id="5f3c1a52-7d0e-4b1c-9a35-0e5a4c0b9d05">
     <name>the grand tour</name>
     <author>BrAInCamp</author>
