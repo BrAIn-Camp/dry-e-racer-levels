@@ -3,210 +3,245 @@
   <game id="5f3c1a52-7d0e-4b1c-9a35-0e5a4c0b9d05">
     <name>the grand tour</name>
     <author>BrAInCamp</author>
+    <difficulty>easy</difficulty>
     <file>levels/5f3c1a52-7d0e-4b1c-9a35-0e5a4c0b9d05.xml</file>
     <lastmodified year="2026" month="12" day="22" hour="12" minute="0" second="0" />
   </game>
   <game id="c2b7e0d4-3a96-4f58-8e21-7b1d5f9a6c30">
     <name>the high road</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/c2b7e0d4-3a96-4f58-8e21-7b1d5f9a6c30.xml</file>
     <lastmodified year="2026" month="12" day="25" hour="12" minute="0" second="0" />
   </game>
   <game id="ade6ba85-afaf-51f2-9db8-0bb278b6bcd1">
     <name>one line</name>
     <author>BrAInCamp</author>
+    <difficulty>insane</difficulty>
     <file>levels/ade6ba85-afaf-51f2-9db8-0bb278b6bcd1.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="927a8367-6410-54b1-8bb4-68badb50f9d6">
     <name>stopping distance</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/927a8367-6410-54b1-8bb4-68badb50f9d6.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="e2dddd57-2e31-5e07-a2ca-d1a45b969c78">
     <name>pick your line</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/e2dddd57-2e31-5e07-a2ca-d1a45b969c78.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="7fc4f1c6-29d5-56d6-8ae9-183d53e1ceaa">
     <name>five boosts</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/7fc4f1c6-29d5-56d6-8ae9-183d53e1ceaa.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="23dc8e47-8f77-5661-9129-c55d644b9578">
     <name>higher and higher</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/23dc8e47-8f77-5661-9129-c55d644b9578.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="4e88a12f-4277-5c98-a863-c4d63a4d06d7">
     <name>touchdown</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/4e88a12f-4277-5c98-a863-c4d63a4d06d7.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="aa8e4df5-348f-5786-b13c-eea736c07402">
     <name>there and back</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/aa8e4df5-348f-5786-b13c-eea736c07402.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="e73fff5c-51dd-5f3c-a278-da195f715ab9">
     <name>loop the loop</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/e73fff5c-51dd-5f3c-a278-da195f715ab9.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="85b6f96d-2b11-5916-a48f-1fa680a2c704">
     <name>threading the needle</name>
     <author>BrAInCamp</author>
+    <difficulty>insane</difficulty>
     <file>levels/85b6f96d-2b11-5916-a48f-1fa680a2c704.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="1bd18495-4cb3-5cee-9bd0-ad4dce5a9331">
     <name>hopscotch</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/1bd18495-4cb3-5cee-9bd0-ad4dce5a9331.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="6080ef3c-3e46-5359-8ee4-3d53fc4b230f">
     <name>skyscraper</name>
     <author>BrAInCamp</author>
+    <difficulty>insane</difficulty>
     <file>levels/6080ef3c-3e46-5359-8ee4-3d53fc4b230f.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="05d72171-de3c-5d77-862d-efd47e26b4b0">
     <name>paving the way</name>
     <author>BrAInCamp</author>
+    <difficulty>insane</difficulty>
     <file>levels/05d72171-de3c-5d77-862d-efd47e26b4b0.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="ef25036a-e291-5102-8367-43508ac4e27c">
     <name>masterclass</name>
     <author>BrAInCamp</author>
+    <difficulty>insane</difficulty>
     <file>levels/ef25036a-e291-5102-8367-43508ac4e27c.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="c7f12b9e-703c-5807-af78-57fa77eeb640">
     <name>christmas eve</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/c7f12b9e-703c-5807-af78-57fa77eeb640.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="cb39cf6a-81cd-5909-b07b-04c157684c3f">
     <name>domino day</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/cb39cf6a-81cd-5909-b07b-04c157684c3f.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="11dc26d9-ca94-5623-9334-465dcdc0a59c">
     <name>from dawn to dusk</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/11dc26d9-ca94-5623-9334-465dcdc0a59c.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="3be7c515-3c9f-5256-8847-1ab21b1109c2">
     <name>the big dipper</name>
     <author>BrAInCamp</author>
+    <difficulty>easy</difficulty>
     <file>levels/3be7c515-3c9f-5256-8847-1ab21b1109c2.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="5a1f3c7d-8e59-5948-861c-47da19faad46">
     <name>boulder run</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/5a1f3c7d-8e59-5948-861c-47da19faad46.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="cf307728-fdfe-5b36-babb-2927fbacc223">
     <name>down the rabbit hole</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/cf307728-fdfe-5b36-babb-2927fbacc223.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="996102a4-6131-547b-96fd-770b706a4f41">
     <name>white water</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/996102a4-6131-547b-96fd-770b706a4f41.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="ca27f61f-3808-5127-a4e0-8d0a07b9c7cf">
     <name>one small hop</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/ca27f61f-3808-5127-a4e0-8d0a07b9c7cf.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="dd6538de-04d4-58e6-8e5e-79ff2986899a">
     <name>snakes and ladders</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/dd6538de-04d4-58e6-8e5e-79ff2986899a.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="71d33933-f15e-5e6e-a61c-9cd58a5fbd39">
     <name>the wrecking yard</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/71d33933-f15e-5e6e-a61c-9cd58a5fbd39.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="0cc2b76c-52cb-5e82-84c0-f19dee65591d">
     <name>extra ball</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/0cc2b76c-52cb-5e82-84c0-f19dee65591d.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="7ddbe185-8f07-53c1-b180-ea70eea95afa">
     <name>to the stars</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/7ddbe185-8f07-53c1-b180-ea70eea95afa.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="7d84727e-1226-5c52-9543-972d9daadacb">
     <name>hole in one</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/7d84727e-1226-5c52-9543-972d9daadacb.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="c6272573-e3c9-5300-a32b-62e490e7abb0">
     <name>through the mirror</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/c6272573-e3c9-5300-a32b-62e490e7abb0.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="e77fe714-a045-5370-ae47-7371114b41f7">
     <name>the big top</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/e77fe714-a045-5370-ae47-7371114b41f7.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="e9b27c6c-a84f-5dde-90b8-c0aea2ef9cae">
     <name>night shift</name>
     <author>BrAInCamp</author>
+    <difficulty>easy</difficulty>
     <file>levels/e9b27c6c-a84f-5dde-90b8-c0aea2ef9cae.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="e61cfd30-78a4-58c3-b0e7-1dd228bec8e4">
     <name>the bell tower</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/e61cfd30-78a4-58c3-b0e7-1dd228bec8e4.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="236c90d8-cdbb-59d7-88c0-99403920fb97">
     <name>slow is smooth</name>
     <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
     <file>levels/236c90d8-cdbb-59d7-88c0-99403920fb97.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="02c42fe2-64f1-5761-a8aa-4b84a654a4bb">
     <name>clockwork</name>
     <author>BrAInCamp</author>
+    <difficulty>easy</difficulty>
     <file>levels/02c42fe2-64f1-5761-a8aa-4b84a654a4bb.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
   <game id="a9ace190-7c59-5404-ae5d-1fc0e85e3b5e">
     <name>back to the drawing board</name>
     <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
     <file>levels/a9ace190-7c59-5404-ae5d-1fc0e85e3b5e.xml</file>
     <lastmodified year="2026" month="12" day="26" hour="12" minute="0" second="0" />
   </game>
