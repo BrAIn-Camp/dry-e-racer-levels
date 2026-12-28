@@ -14,6 +14,13 @@
     <file>levels/c2b7e0d4-3a96-4f58-8e21-7b1d5f9a6c30.xml</file>
     <lastmodified year="2026" month="12" day="25" hour="12" minute="0" second="0" />
   </game>
+  <game id="3f5e7191-478c-569f-9304-2aa81bfd807e">
+    <name>pop the cork</name>
+    <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
+    <file>levels/3f5e7191-478c-569f-9304-2aa81bfd807e.xml</file>
+    <lastmodified year="2026" month="12" day="27" hour="12" minute="0" second="0" />
+  </game>
   <game id="ade6ba85-afaf-51f2-9db8-0bb278b6bcd1">
     <name>one line</name>
     <author>BrAInCamp</author>
