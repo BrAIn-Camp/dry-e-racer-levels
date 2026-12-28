@@ -21,6 +21,13 @@
     <file>levels/3f5e7191-478c-569f-9304-2aa81bfd807e.xml</file>
     <lastmodified year="2026" month="12" day="27" hour="12" minute="0" second="0" />
   </game>
+  <game id="878b0f81-5650-57a5-a337-a52ecb5e7880">
+    <name>some assembly required</name>
+    <author>BrAInCamp</author>
+    <difficulty>medium</difficulty>
+    <file>levels/878b0f81-5650-57a5-a337-a52ecb5e7880.xml</file>
+    <lastmodified year="2026" month="12" day="27" hour="12" minute="0" second="0" />
+  </game>
   <game id="ade6ba85-afaf-51f2-9db8-0bb278b6bcd1">
     <name>one line</name>
     <author>BrAInCamp</author>
