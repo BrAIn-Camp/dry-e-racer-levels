@@ -28,6 +28,13 @@
     <file>levels/878b0f81-5650-57a5-a337-a52ecb5e7880.xml</file>
     <lastmodified year="2026" month="12" day="27" hour="12" minute="0" second="0" />
   </game>
+  <game id="64d8d811-bfea-5c17-b8dc-069f78e699ec">
+    <name>going up</name>
+    <author>BrAInCamp</author>
+    <difficulty>hard</difficulty>
+    <file>levels/64d8d811-bfea-5c17-b8dc-069f78e699ec.xml</file>
+    <lastmodified year="2026" month="12" day="27" hour="12" minute="0" second="0" />
+  </game>
   <game id="ade6ba85-afaf-51f2-9db8-0bb278b6bcd1">
     <name>one line</name>
     <author>BrAInCamp</author>
